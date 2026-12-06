@@ -1,0 +1,30 @@
+{
+  "name": "rheostream",
+  "version": "1.0.0",
+  "description": "Connects to mcp.rheo.stream with your workspace token to manage Current work items, Leads opportunities, Recallatron memory, and Relationships.",
+  "author": {
+    "name": "rheoStream",
+    "url": "https://rheo.stream"
+  },
+  "homepage": "https://rheo.stream",
+  "repository": "https://github.com/rheos/rheostream-plugin",
+  "license": "MIT",
+  "keywords": [
+    "rheostream",
+    "workspace",
+    "memory",
+    "tasks",
+    "crm",
+    "leads",
+    "operations"
+  ],
+  "userConfig": {
+    "mcp_token": {
+      "type": "string",
+      "title": "rheoStream MCP token",
+      "description": "Your rheoStream workspace MCP token (starts with rheo_mcp_). Stored in your system credential store and sent only to mcp.rheo.stream.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}
