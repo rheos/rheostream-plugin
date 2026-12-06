@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "rheostream",
+  "displayName": "rheoStream",
+  "version": "1.0.0",
+  "description": "Run workspace operations, manage Current work items and Leads pipelines, search Recallatron memory, and track Relationships via mcp.rheo.stream.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Show a summary of open, woke, and overdue work items in Current",
+    "Search Recallatron memories for past architecture decisions on this topic",
+    "List open Leads opportunities with follow-ups due this week"
+  ],
+  "author": {
+    "name": "rheoStream",
+    "url": "https://rheo.stream"
+  },
+  "homepage": "https://rheo.stream",
+  "repository": "https://github.com/rheos/rheostream-plugin",
+  "license": "MIT",
+  "keywords": [
+    "rheostream",
+    "workspace",
+    "memory",
+    "tasks",
+    "crm",
+    "leads",
+    "operations"
+  ]
+}

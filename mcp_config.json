@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "rheostream": {
+      "url": "https://mcp.rheo.stream",
+      "headers": {
+        "Authorization": "Bearer ${RHEOSTREAM_MCP_TOKEN}"
+      },
+      "variables": [
+        {
+          "name": "RHEOSTREAM_MCP_TOKEN",
+          "title": "rheoStream MCP Token",
+          "description": "Your rheoStream workspace MCP token (starts with rheo_mcp_). Sent only to mcp.rheo.stream.",
+          "link": "https://rheo.stream"
+        }
+      ]
+    }
+  }
+}

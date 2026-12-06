@@ -1,0 +1,13 @@
+{
+  "name": "rheostream-plugin",
+  "private": true,
+  "type": "module",
+  "description": "rheoStream plugin for Antigravity and Claude Code, with manifest and token-hygiene checks.",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

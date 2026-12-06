@@ -1,0 +1,19 @@
+{
+  "name": "rheostream",
+  "owner": {
+    "name": "rheoStream",
+    "url": "https://rheo.stream"
+  },
+  "metadata": {
+    "description": "rheoStream plugin for Claude Code: workspace operations, Current work items, Leads pipelines, Recallatron memory, and Relationships via mcp.rheo.stream."
+  },
+  "plugins": [
+    {
+      "name": "rheostream",
+      "source": "./",
+      "description": "Connects to mcp.rheo.stream with your workspace token to manage Current work items, Leads opportunities, Recallatron memory, and Relationships.",
+      "category": "productivity",
+      "homepage": "https://rheo.stream"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "rheostream": {
+      "type": "http",
+      "url": "https://mcp.rheo.stream",
+      "headers": {
+        "Authorization": "Bearer ${user_config.mcp_token}"
+      }
+    }
+  }
+}
